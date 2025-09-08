@@ -1,0 +1,5 @@
+.venv
+DEPENDENCIES.txt
+FEATURES.txt
+financiall_tracker.json
+testing*
